@@ -1,0 +1,22 @@
+{
+  "best_model": "Gradient Boosting Regressor",
+  "n_train": 8153,
+  "n_test": 2039,
+  "categorical_features": [
+    "Product Name",
+    "Origin_Factory",
+    "Region",
+    "Ship Mode"
+  ],
+  "numerical_features": [
+    "Distance_km",
+    "Factory_Lat",
+    "Factory_Lon",
+    "Dest_Lat",
+    "Dest_Lon",
+    "Delta_Lat",
+    "Delta_Lon",
+    "Units",
+    "Sales"
+  ]
+}

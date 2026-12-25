@@ -1,0 +1,112 @@
+feature,importance,feature_group,model
+cat__Ship Mode_Same Day,2.568577380346857,Ship Mode,Linear Regression
+cat__Ship Mode_Standard Class,2.382758777075071,Ship Mode,Linear Regression
+cat__Ship Mode_Second Class,0.6286309233122146,Ship Mode,Linear Regression
+cat__Product Name_Nerds,0.44579543328953186,Product Name,Linear Regression
+cat__Ship Mode_First Class,0.4428123200404264,Ship Mode,Linear Regression
+cat__Product Name_Laffy Taffy,0.3106511344731477,Product Name,Linear Regression
+cat__Product Name_Everlasting Gobstopper,0.23753312772367757,Product Name,Linear Regression
+cat__Region_Pacific,0.21376761697588545,Region,Linear Regression
+cat__Product Name_SweeTARTS,0.17516217161399047,Product Name,Linear Regression
+cat__Product Name_Hair Toffee,0.1640967466627124,Product Name,Linear Regression
+cat__Region_Atlantic,0.16064551509534125,Region,Linear Regression
+cat__Product Name_Fizzy Lifting Drinks,0.1275979513049626,Product Name,Linear Regression
+cat__Product Name_Kazookles,0.12724602658990866,Product Name,Linear Regression
+cat__Origin_Factory_Secret Factory,0.11112664445919801,Origin,Linear Regression
+cat__Product Name_Fun Dip,0.10995844342274877,Product Name,Linear Regression
+num__Dest_Lon,0.09960459126772592,Dest,Linear Regression
+cat__Region_Gulf,0.08307782606209238,Region,Linear Regression
+cat__Product Name_Lickable Wallpaper,0.08281162788573021,Product Name,Linear Regression
+num__Delta_Lon,0.06202078210209551,Delta,Linear Regression
+cat__Origin_Factory_Sugar Shack,0.05765738067980577,Origin,Linear Regression
+cat__Product Name_Wonka Gum,0.04359485537873534,Product Name,Linear Regression
+cat__Product Name_Wonka Bar - Milk Chocolate,0.042317239627650174,Product Name,Linear Regression
+cat__Origin_Factory_The Other Factory,0.03685072007279689,Origin,Linear Regression
+cat__Origin_Factory_Wicked Choccy's,0.03205885048924904,Origin,Linear Regression
+cat__Region_Interior,0.02995572418156186,Region,Linear Regression
+num__Factory_Lon,0.022024195602530907,Factory,Linear Regression
+cat__Origin_Factory_Lot's O' Nuts,0.015440306782676326,Origin,Linear Regression
+cat__Product Name_Wonka Bar -Scrumdiddlyumptious,0.012806398740587243,Product Name,Linear Regression
+num__Factory_Lat,0.01028712986460248,Factory,Linear Regression
+cat__Product Name_Wonka Bar - Triple Dazzle Caramel,0.010258389138382978,Product Name,Linear Regression
+cat__Product Name_Wonka Bar - Nutty Crunch Surprise,0.009215290146797183,Product Name,Linear Regression
+num__Distance_km,0.007717029560609525,Distance,Linear Regression
+cat__Product Name_Wonka Bar - Fudge Mallows,0.006581382104687427,Product Name,Linear Regression
+num__Sales,0.004838389285041573,Sales,Linear Regression
+num__Dest_Lat,0.002828769118203911,Dest,Linear Regression
+num__Units,0.0019140406468399177,Units,Linear Regression
+num__Delta_Lat,0.0004792371970698727,Delta,Linear Regression
+cat__Ship Mode_Standard Class,0.737183105549886,Ship Mode,Random Forest Regressor
+cat__Ship Mode_Same Day,0.15646744137294238,Ship Mode,Random Forest Regressor
+cat__Ship Mode_First Class,0.025837804710835514,Ship Mode,Random Forest Regressor
+cat__Ship Mode_Second Class,0.018933549391170628,Ship Mode,Random Forest Regressor
+num__Sales,0.014569460611642333,Sales,Random Forest Regressor
+num__Delta_Lat,0.007557212801563214,Delta,Random Forest Regressor
+num__Dest_Lat,0.007532476970352675,Dest,Random Forest Regressor
+num__Dest_Lon,0.007333825283208549,Dest,Random Forest Regressor
+num__Distance_km,0.005629796060565571,Distance,Random Forest Regressor
+num__Delta_Lon,0.0050361392275061105,Delta,Random Forest Regressor
+num__Units,0.004888821060953327,Units,Random Forest Regressor
+cat__Product Name_Wonka Bar - Milk Chocolate,0.0015011368244969578,Product Name,Random Forest Regressor
+cat__Product Name_Wonka Bar -Scrumdiddlyumptious,0.0014666024409895925,Product Name,Random Forest Regressor
+cat__Product Name_Wonka Bar - Fudge Mallows,0.0014067740760912461,Product Name,Random Forest Regressor
+cat__Product Name_Wonka Bar - Nutty Crunch Surprise,0.0011244603868659322,Product Name,Random Forest Regressor
+cat__Region_Interior,0.0010249273887110528,Region,Random Forest Regressor
+cat__Product Name_Wonka Bar - Triple Dazzle Caramel,0.0009705094165889759,Product Name,Random Forest Regressor
+num__Factory_Lat,0.0002821534076667317,Factory,Random Forest Regressor
+cat__Region_Atlantic,0.00023614405736158118,Region,Random Forest Regressor
+cat__Region_Gulf,0.00019691337220113136,Region,Random Forest Regressor
+num__Factory_Lon,0.0001776480240128374,Factory,Random Forest Regressor
+cat__Product Name_Wonka Gum,0.00014243774967382855,Product Name,Random Forest Regressor
+cat__Region_Pacific,0.00013921006676599499,Region,Random Forest Regressor
+cat__Origin_Factory_Secret Factory,8.815781807415196e-05,Origin,Random Forest Regressor
+cat__Origin_Factory_Lot's O' Nuts,8.525197464216557e-05,Origin,Random Forest Regressor
+cat__Origin_Factory_Wicked Choccy's,6.646129630823064e-05,Origin,Random Forest Regressor
+cat__Product Name_Kazookles,5.26443592589261e-05,Product Name,Random Forest Regressor
+cat__Origin_Factory_The Other Factory,4.3756703857149836e-05,Origin,Random Forest Regressor
+cat__Product Name_Lickable Wallpaper,1.4009337945031758e-05,Product Name,Random Forest Regressor
+cat__Origin_Factory_Sugar Shack,1.1168257862246547e-05,Origin,Random Forest Regressor
+cat__Product Name_SweeTARTS,0.0,Product Name,Random Forest Regressor
+cat__Product Name_Laffy Taffy,0.0,Product Name,Random Forest Regressor
+cat__Product Name_Nerds,0.0,Product Name,Random Forest Regressor
+cat__Product Name_Everlasting Gobstopper,0.0,Product Name,Random Forest Regressor
+cat__Product Name_Fizzy Lifting Drinks,0.0,Product Name,Random Forest Regressor
+cat__Product Name_Fun Dip,0.0,Product Name,Random Forest Regressor
+cat__Product Name_Hair Toffee,0.0,Product Name,Random Forest Regressor
+cat__Ship Mode_Standard Class,0.7578862084073152,Ship Mode,Gradient Boosting Regressor
+cat__Ship Mode_Same Day,0.16056259567445924,Ship Mode,Gradient Boosting Regressor
+cat__Ship Mode_First Class,0.026430096323337322,Ship Mode,Gradient Boosting Regressor
+cat__Ship Mode_Second Class,0.021508821344493428,Ship Mode,Gradient Boosting Regressor
+num__Dest_Lat,0.0068484614095761,Dest,Gradient Boosting Regressor
+num__Sales,0.005708273434025512,Sales,Gradient Boosting Regressor
+num__Dest_Lon,0.0048095066233382585,Dest,Gradient Boosting Regressor
+num__Delta_Lat,0.004251387570098267,Delta,Gradient Boosting Regressor
+num__Delta_Lon,0.003366904413162712,Delta,Gradient Boosting Regressor
+num__Distance_km,0.002685937860982155,Distance,Gradient Boosting Regressor
+num__Units,0.0018551503813122405,Units,Gradient Boosting Regressor
+cat__Region_Interior,0.0009116597724867083,Region,Gradient Boosting Regressor
+cat__Product Name_Wonka Bar - Milk Chocolate,0.0006354244078127491,Product Name,Gradient Boosting Regressor
+cat__Product Name_Wonka Bar - Triple Dazzle Caramel,0.00037421177591640204,Product Name,Gradient Boosting Regressor
+cat__Product Name_Wonka Bar - Fudge Mallows,0.00035180112659890817,Product Name,Gradient Boosting Regressor
+cat__Region_Atlantic,0.00029209589130965485,Region,Gradient Boosting Regressor
+cat__Product Name_Wonka Bar - Nutty Crunch Surprise,0.00029035053947558187,Product Name,Gradient Boosting Regressor
+cat__Product Name_Wonka Gum,0.00026115089260898275,Product Name,Gradient Boosting Regressor
+cat__Product Name_Wonka Bar -Scrumdiddlyumptious,0.0002481937044281882,Product Name,Gradient Boosting Regressor
+cat__Product Name_Kazookles,0.000135302255657084,Product Name,Gradient Boosting Regressor
+cat__Product Name_Laffy Taffy,0.00010857694629483878,Product Name,Gradient Boosting Regressor
+num__Factory_Lat,8.646095134629269e-05,Factory,Gradient Boosting Regressor
+cat__Product Name_Fun Dip,8.08355275731237e-05,Product Name,Gradient Boosting Regressor
+cat__Origin_Factory_The Other Factory,7.618838030730391e-05,Origin,Gradient Boosting Regressor
+cat__Region_Pacific,6.207411448345744e-05,Region,Gradient Boosting Regressor
+cat__Product Name_Nerds,5.330765127719049e-05,Product Name,Gradient Boosting Regressor
+cat__Product Name_Everlasting Gobstopper,3.172140756515311e-05,Product Name,Gradient Boosting Regressor
+cat__Region_Gulf,2.0883511860156514e-05,Region,Gradient Boosting Regressor
+cat__Product Name_SweeTARTS,2.0769768174624988e-05,Product Name,Gradient Boosting Regressor
+cat__Product Name_Hair Toffee,1.86512882033132e-05,Product Name,Gradient Boosting Regressor
+cat__Product Name_Lickable Wallpaper,1.701698509196647e-05,Product Name,Gradient Boosting Regressor
+cat__Origin_Factory_Lot's O' Nuts,5.002287096012542e-06,Origin,Gradient Boosting Regressor
+num__Factory_Lon,4.666205699463787e-06,Factory,Gradient Boosting Regressor
+cat__Origin_Factory_Secret Factory,3.1116663227707486e-07,Origin,Gradient Boosting Regressor
+cat__Product Name_Fizzy Lifting Drinks,0.0,Product Name,Gradient Boosting Regressor
+cat__Origin_Factory_Wicked Choccy's,0.0,Origin,Gradient Boosting Regressor
+cat__Origin_Factory_Sugar Shack,0.0,Origin,Gradient Boosting Regressor

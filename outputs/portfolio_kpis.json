@@ -1,0 +1,9 @@
+{
+  "lead_time_reduction_pct": 16.89,
+  "profit_impact_stability": 99.81,
+  "scenario_confidence_score": 85.38,
+  "recommendation_coverage_pct": 80.0,
+  "order_coverage_pct": 96.96,
+  "total_profit_delta": 1705.72,
+  "avg_distance_reduction_pct": 25.23
+}
